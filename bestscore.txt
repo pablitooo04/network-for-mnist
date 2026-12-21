@@ -1,0 +1,8 @@
+>>> train
+[DATA] Loaded 60000 samples for training...
+[TRAIN] epochs: 5, n_samples: 60000
+TOTAL RUNTIME: 1201 seconds.
+
+>>> evaluate
+[DATA] Loaded 10000 samples for evaluation...
+[EVALUATION]: 96.61%

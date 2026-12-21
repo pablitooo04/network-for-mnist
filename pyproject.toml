@@ -1,0 +1,9 @@
+[project]
+name = "network-for-mnist"
+version = "0.1.0"
+description = "Neural Network for mnist dataset."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "tqdm>=4.70.2",
+]
