@@ -1,0 +1,35 @@
+# 1_000 samples
+[TRAIN] epochs: 3, n_samples: 1000
+[EVALUATION]: 85.75%
+
+# 2_500 samples
+[TRAIN] epochs: 3, n_samples: 2500
+[EVALUATION]: 89.1%
+
+# 5_000 samples
+[TRAIN] epochs: 3, n_samples: 5000
+[EVALUATION]: 91.22%
+
+# 10_000 samples
+[TRAIN] epochs: 3, n_samples: 10000
+[EVALUATION]: 93.33%
+
+# 20_000 samples
+[TRAIN] epochs: 3, n_samples: 20000
+[EVALUATION]: 94.67%
+
+# 30_000 samples
+[TRAIN] epochs: 3, n_samples: 30000
+[EVALUATION]: 95.39%
+
+# 40_000 samples
+[TRAIN] epochs: 3, n_samples: 40000
+[EVALUATION]: 95.3%
+
+# 50_000 samples
+[TRAIN] epochs: 3, n_samples: 50000
+[EVALUATION]: 96.19%
+
+# 60_000 samples
+[TRAIN] epochs: 3, n_samples: 60000
+[EVALUATION]: 96.61%

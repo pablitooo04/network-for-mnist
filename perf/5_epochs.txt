@@ -1,0 +1,36 @@
+# 1_000 samples
+[TRAIN] epochs: 5, n_samples: 1000
+[EVALUATION]: 86.39%
+
+# 2_500 samples
+[TRAIN] epochs: 5, n_samples: 2500
+[EVALUATION]: 90.2%
+
+# 5_000 samples
+[TRAIN] epochs: 5, n_samples: 5000
+[EVALUATION]: 91.78%
+
+# 10_000 samples
+[TRAIN] epochs: 5, n_samples: 10000
+[EVALUATION]: 94.26%
+
+# 20_000 samples
+[TRAIN] epochs: 5, n_samples: 20000
+[EVALUATION]: 95.27%
+
+# 30_000 samples
+[TRAIN] epochs: 5, n_samples: 30000
+[EVALUATION]: 96.12%
+
+# 40_000 samples
+[TRAIN] epochs: 5, n_samples: 40000
+[EVALUATION]: 96.34%
+
+# 50_000 samples
+[TRAIN] epochs: 5, n_samples: 50000
+[EVALUATION]: 95.98%
+
+# 60_000 samples (whole corpus)
+
+[TRAIN] epochs: 5, n_samples: 60000
+[EVALUATION]: 96.61%
